@@ -1,0 +1,70 @@
+    1  clear
+    2  git clone https://github.com/liudmyla7ua-svg/HW_10.git
+    3  cd HW_10
+    4  touch text_ignore.txt
+    5  git status
+    6  git add text_ignore.txt
+    7  git status
+    8  notepad .gitignore
+    9  git status
+   10  notepad .gitignor
+   11  git status
+   12  git status
+   13  notepad .gitignore
+   14  git status
+   15  git add .gitignore
+   16  git status
+   17  notepad .gitignor
+   18  git status
+   19  git commit -m "Changed gitignore"
+   20  git status
+   21  cd GIT
+   22  touch main_test.txt
+   23  git status
+   24  clear
+   25  git clone https://github.com/liudmyla7ua-svg/HW_10.git
+   26  touch main_test.txt
+   27  git status
+   28  cd HW_10
+   29  touch main_test.txt
+   30  git status
+   31  git add .gitignore
+   32  git status
+   33  git add main_test.txt
+   34  git status
+   35  git commit -m "Created a new file"
+   36  git status
+   37  cd Desktop
+   38  cd GIT(Homework)
+   39  cd GIT_Homework
+   40  git clonehttps://github.com/liudmyla7ua-svg/HW_10.git
+   41  git clone https://github.com/liudmyla7ua-svg/HW_10.git
+   42  cd HW_10
+   43  git status
+   44  touch text_ignore.txt
+   45  notepad .gitignore
+   46  git status
+   47  git add .gitignore
+   48  git status
+   49  git commit -m ".gitignore modifield"
+   50  touch main_test.txt
+   51  git status
+   52  git add main_test.txt
+   53  git status
+   54  git commit -m "New file created"
+   55  git checkout -b develop
+   56  touch develop_test.txt
+   57  git status
+   58  git add develop_test.txt
+   59  git status
+   60  git commit -m "New file created"
+   61  notepad develop_test.txt
+   62  git status
+   63  git add develop_test.txt
+   64  git status
+   65  git commit -m "File develop_test.txt changed"
+   66  git checkout main
+   67  git merge develop
+   68  git commit
+   69  git log
+   70  history>command_list.csv
